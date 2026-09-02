@@ -1,0 +1,6 @@
+{
+  "name": "Adivinhe o Jogador",
+  "description": "Jogo de adivinhação de jogadores de futebol com dicas dinâmicas, ranking local, modos Fácil, Normal e Difícil, e mais de 200 atletas reais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
