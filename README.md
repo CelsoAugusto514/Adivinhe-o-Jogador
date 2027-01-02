@@ -59,7 +59,7 @@ Cada rodada permite três tentativas, com pontuação diferente de acordo com a 
 
 | Resultado da rodada | Ranking |
 |:---:|:---:|
-| ![Resultado](assets/screenshots/result.png) | ![Ranking](assets/screenshots/ranking.png) |
+| ![Resultado](assets/screenshots/result-full.png) | ![Ranking](assets/screenshots/ranking.png) |
 
 ## 🛠️ Tecnologias utilizadas
 
